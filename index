@@ -1,0 +1,545 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html><head></head><body>
+
+
+
+
+
+
+
+
+
+
+
+<nav>
+  <a rel="noopener" class="nav-logo" href="javascript://">Bryan Soloman</a>
+  <ul class="nav-links">
+    <li><a rel="noopener" href="javascript://">R&#233;sum&#233;</a></li>
+    <li><a rel="noopener" href="javascript://">Internship</a></li>
+    <li><a rel="noopener" href="javascript://">Agency</a></li>
+    <li><a rel="noopener" href="javascript://">Projects</a></li>
+    <li><a rel="noopener" href="javascript://">CHES Areas</a></li>
+    <li><a rel="noopener" href="javascript://">Reflection</a></li>
+    <li><a rel="noopener" href="javascript://">PH &amp; ABA</a></li>
+    <li><a rel="noopener" href="javascript://">Contact</a></li>
+  </ul>
+</nav>
+
+
+<section>
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-grid-lines"></div>
+  <div class="hero-text">
+    <div class="hero-eyebrow">Public Health E-Portfolio</div>
+    <h1>Bryan<br/><span class="hero-title-accent">Soloman</span></h1>
+    <div class="hero-subtitle">
+      Public Health candidate and ABA paraprofessional dedicated to empowering neurodiverse individuals and families through evidence based, community centered interventions.
+    </div>
+    <div class="hero-tags">
+      <span class="tag">Public Health</span>
+      <span class="tag">ABA</span>
+      <span class="tag">Health Education</span>
+      <span class="tag">CHES Candidate</span>
+    </div>
+    <a rel="noopener" href="javascript://" class="hero-cta">View Portfolio ↓</a>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-card">
+      <div class="hero-card-label">Internship Site</div>
+      <div class="hero-card-value">Living Soul of NY ABA</div>
+      <div class="hero-card-sub">Rochester, New York</div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-label">Academic Program</div>
+      <div class="hero-card-value">Public Health</div>
+      <div class="hero-card-sub">SUNY Brockport</div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-label">Internship Period</div>
+      <div class="hero-card-value">Spring 2026</div>
+      <div class="hero-card-sub">Jan 2026 - May 2026</div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-label">Focus Area</div>
+      <div class="hero-card-value">Applied Behavior Analysis + Public Health</div>
+      <div class="hero-card-sub">Neurodiverse Populations &#183; Family Empowerment</div>
+    </div>
+  </div>
+</section>
+
+
+<section>
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Section 01</div>
+      <h2>R&#233;sum&#233;</h2>
+    </div>
+    <div class="resume-grid">
+      
+      <div class="resume-block">
+        <h3>Education</h3>
+        <div class="resume-item">
+          <div class="resume-item-header">
+            <div class="resume-item-title">Bachelor&#39;s of Science in Public Health</div>
+            <span class="resume-item-date">In Progress</span>
+          </div>
+          <div class="resume-item-org">SUNY BROCKPORT | Department of Public Health</div>
+          <div class="resume-item-desc">Class of 2026</div>
+        </div>
+        <div class="resume-item">
+          <div class="resume-item-header">
+            <div class="resume-item-title">FEMA</div>
+            <span class="resume-item-date">2026</span>
+          </div>
+          <div class="resume-item-org">Federal Emergency Management Administration</div>
+          <div class="resume-item-desc">Independent Study</div>
+        </div>
+      </div>
+      
+      <div class="resume-block">
+        <h3>Certifications &amp; Credentials</h3>
+        <div>
+          <span class="cert-badge">Safety Care Certified</span>
+          <span class="cert-badge">FEMA Certified</span>
+          <span class="cert-badge">CHES Candidate</span>
+          <span class="cert-badge">CPR / First Aid Certified</span>
+        </div>
+      </div>
+      
+      <div class="resume-block">
+        <h3>Professional Experience</h3>
+        <div class="resume-item">
+          <div class="resume-item-header">
+            <div class="resume-item-title">Public Health Technician</div>
+            <span class="resume-item-date">Spring 2025</span>
+          </div>
+          <div class="resume-item-org">Living Soul of NY ABA &#183; Rochester, NY</div>
+          <div class="resume-item-desc">Developed health education materials (newsletters, brochures, flyers) to increase caregiver knowledge and engagement. Applied CHES competencies across planning, implementation, advocacy, and communication targeted towards community outreach.</div>
+        </div>
+        <div class="resume-item">
+          <div class="resume-item-header">
+            <div class="resume-item-title">Behavior Technician</div>
+            <span class="resume-item-date">2024–Present</span>
+          </div>
+          <div class="resume-item-org">Living Soul of NY ABA &#183; Rochester, NY</div>
+          <div class="resume-item-desc">Implemented ABA programming under BCBA supervision for clients with autism spectrum disorder and other behavioral diagnoses.</div>
+        </div>
+      </div>
+      
+      <div class="resume-block">
+        <h3>Core Competencies</h3>
+        <div class="resume-item">
+          <div class="resume-item-title" style="font-size:13px;margin-bottom:8px;">Public Health Skills</div>
+          <div class="resume-item-desc">Needs assessment &#183; Health communication &#183; Program planning &#183; Community outreach &#183; Health education material development &#183; Social Determinants of Health</div>
+        </div>
+        <div class="resume-item">
+          <div class="resume-item-title" style="font-size:13px;margin-bottom:8px;">ABA &amp; Clinical Skills</div>
+          <div class="resume-item-desc">Verbal Behavior Model &#183; Natural Environment Teaching (NET) &#183; Discrete Trial Training &#183; Behavior intervention plan implementation &#183; Data collection &amp; analysis</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section>
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Section 02</div>
+      <h2>Internship Job Description</h2>
+    </div>
+    <p style="max-width:680px;font-size:15px;margin-bottom:40px;">
+      As a Public Health Intern at Living Soul of NY ABA, applying a public health lens to applied behavior analysis practice.</p>
+    <div class="duties-grid">
+      <div class="duty-card">
+        <div class="duty-icon">&#128203;</div>
+        <h3>Health Education Materials</h3>
+        <p>Researched then designed and produced newsletters and creating an agency brochure. Moreover, spreading awareness through flyers on social media to build caregiver knowledge and community engagement of ABA practices</p>
+      </div>
+      <div class="duty-card">
+        <div class="duty-icon">&#127919;</div>
+        <h3>Needs Assessment</h3>
+        <p>Created and identified informational gaps amongst our community caregivers and community. Then, conducting informal needs assessments to guide content priorities for health communications.</p>
+      </div>
+      <div class="duty-card">
+        <div class="duty-icon">&#128227;</div>
+        <h3>Advocacy and Outreach</h3>
+        <p>Crafted &#39;calls-to-action&#39; and created advocacy messages to help strengthen awareness of ABA services and debunk myths about neurodivergent communities with intent of reaching broader audiences.</p>
+      </div>
+      <div class="duty-card">
+        <div class="duty-icon">&#129309;</div>
+        <h3>Caregiver Empowerment</h3>
+        <p>Supported the agency&#39;s mission by developing resources to equip families the knowledge &amp; tools to reinforce therapeutic goals in a home environment.</p>
+      </div>
+      <div class="duty-card">
+        <div class="duty-icon">&#128202;</div>
+        <h3>Program Evaluation</h3>
+        <p>Contributed to tracking and measuring the impact of health education interventions.</p>
+      </div>
+      <div class="duty-card">
+        <div class="duty-icon">&#127963;️</div>
+        <h3>CHES Competency Application</h3>
+        <p>Aligned work with NCHEC&#39;s Areas of Responsibility for Health Education Specialists, demonstrating professional competencies.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section>
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Section 03</div>
+      <h2>Agency Overview</h2>
+    </div>
+    <div class="agency-layout">
+      <div>
+        <h3 style="font-size:26px;margin-bottom:16px;">Living Soul of NY ABA</h3>
+        <p>
+          Living Soul of NY ABA is a locally, owned applied behavior analysis(ABA) practice based in Rochester, New York. The agency is extremely dedicated to empowering and educate neurodiverse clients and their families through evidence-based interventions that are focused on compassionate, culturally responsive, and clinical ethics.</p>
+        <p>
+          Services are grounded in the Verbal Behavior Model and Natural Environment Teaching (NET), with a focus on aiding communication, social skills, coping strategies, and self care. <br/><br/>The agency serves clients across the autism spectrum (ASD) and related diagnoses which involves family participation as a cornerstone for effective treatment.
+        </p>
+        <div class="agency-pillars">
+          <div class="pillar">
+            <div class="pillar-title">Verbal Behavior Model</div>
+            <div class="pillar-text">Systematic approach to teaching functional communication skills</div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-title">Natural Environment Teaching</div>
+            <div class="pillar-text">Skills taught within naturalistic, meaningful contexts</div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-title">Family Empowerment</div>
+            <div class="pillar-text">Caregivers as active partners in the therapeutic process. Staff will ensure that parents are given resources to better understand behavioral challenges.</div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-title">Holistic Focus</div>
+            <div class="pillar-text">Emphasis on communication, social skills, coping &amp; self care</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-size:18px;margin-bottom:24px;color: var;">Agency Growth Timeline</h3>
+        <div class="agency-timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">2024</div>
+            <div class="resume-item-title" style="font-size:15px;">Behavior Technician</div>
+            <div class="timeline-text">Learning about roles and responsibilities of being a Behavioral Technician as well as ethics to use in the clinical setting.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot" style="background:var;"></div>
+            <div class="timeline-year">2025</div>
+            <div class="resume-item-title" style="font-size:15px;">Trainings &amp; Education</div>
+            <div class="timeline-text">Foundations of Applied Behavior analysis, and trainings aimed at discrete trail testing (DTT) and Natural Environment Teaching (NET)</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot" style="background:var;"></div>
+            <div class="timeline-year">2025</div>
+            <div class="resume-item-title" style="font-size:15px;">Public lens of ABA</div>
+            <div class="timeline-text">With my education and experience, from SUNY Brockport I was able to use my skills to help program plan, conduct outreach and aide in therapeutic practices since partnering with Living Souls of NY</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot" style="background:var;"></div>
+            <div class="timeline-year">2026</div>
+            <div class="resume-item-title" style="font-size:15px;">Public Health Partnership</div>
+            <div class="timeline-text">Bryan Solomon joined as a Public Health Intern, integrating health education, advocacy, and community outreach into the agency&#39;s expanding mission.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section>
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Section 04</div>
+      <h2>Project Proposal &amp; Report</h2>
+    </div>
+    <p style="max-width:640px;margin-bottom:40px;">
+      During the internship, I developed health education materials to advance caregiver knowledge and promote agency visibility, as well as celebrate clients progress.</p>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-card-header" style="background:var;">
+          <div class="project-type">Newsletter</div>
+          <h3>Newsletters</h3>
+        </div>
+        <div class="project-card-body">
+          <p>A needs assessment-informed newsletter distributed to caregivers and community members, showcasing the agency services, upcoming events, and evidence based strategies families could use at home. Addressing knowledge gaps identified through informal community assessment.<br/><br/>Advocacy focused newsletter featuring a call-to-action to engage caregivers in community events. Moreover, raise awareness about the rights of neurodiverse individuals. Encouraging participation and informed families about available resources and supports.</p>
+          <div>
+            <div class="impact-stat">
+              <span class="impact-stat-label">CHES Area</span>
+              <span class="impact-stat-value">Planning</span>
+            </div>
+            <div class="impact-stat">
+              <span class="impact-stat-label">Impact</span>
+              <span class="impact-stat-value">↑ Caregiver Knowledge</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-card-header" style="background:#1a5a6e;">
+          <div class="project-type">Awareness</div>
+          <h3>Advocacy &amp; Health Communication</h3>
+        </div>
+        <div class="project-card-body">
+          <p>During my public health internship at Living Soul of NY ABA, I explored Pathological Demand Avoidance (PDA) through a public health and applied behavior analysis lens to better understand how communication styles and how environmental demands can affect autistic individuals.<br/><br/>My findings focused on utilizing declarative language, aiming to reduce stress-based demands, as well as promoting supportive interactions between caregivers, staff, and clients.&#160;</p>
+          <div>
+            <div class="impact-stat">
+              <span class="impact-stat-label">CHES Area</span>
+              <span class="impact-stat-value">Advocacy</span>
+            </div>
+            <div class="impact-stat">
+              <span class="impact-stat-label">Impact</span>
+              <span class="impact-stat-value">↑ Information Sharing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-card-header" style="background:var;">
+          <div class="project-type">Brochure</div>
+          <h3>Agency Brochure</h3>
+        </div>
+        <div class="project-card-body">
+          <p>Professionally designed the agency brochure for distribution to potential clients, additionally making referral sources. Communicating Living Soul&#39;s mission, services, evidence-based approach, and contact information in a clear, accessible format.</p>
+          <div>
+            <div class="impact-stat">
+              <span class="impact-stat-label">CHES Area</span>
+              <span class="impact-stat-value">Implementation</span>
+            </div>
+            <div class="impact-stat">
+              <span class="impact-stat-label">Reach</span>
+              <span class="impact-stat-value">Community-Wide</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-card-header" style="background:#8b5e3c;">
+          <div class="project-type">Flyer</div>
+          <h3>ABA-Wins Flyer</h3>
+        </div>
+        <div class="project-card-body">
+          <p>A celebratory flyer highlighting client achievements and therapy milestones to motivate families, recognize progress, and illustrate the impact of ABA services. Serving as a leadership and management artifact by coordinating information across the care team.</p>
+          <div>
+            <div class="impact-stat">
+              <span class="impact-stat-label">CHES Area</span>
+              <span class="impact-stat-value">Leadership</span>
+            </div>
+            <div class="impact-stat">
+              <span class="impact-stat-label">Effect</span>
+              <span class="impact-stat-value">↑ Family Motivation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section>
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Section 05</div>
+      <h2>NCHEC Areas of Responsibility</h2>
+    </div>
+    <p style="max-width:640px;margin-bottom:40px;">My internship demonstrates competency across four of NCHEC&#39;s Eight Areas of Responsibility for Health Education Specialists, as evidenced by the artifacts produced during the placement.
+    </p>
+    <div class="areas-grid">
+      <div class="area-card">
+        <div class="area-number">I</div>
+        <div>
+          <div class="area-label">Area of Responsibility</div>
+          <h3>Planning</h3>
+          <p>Conducted informal needs assessments to identify caregiver knowledge gaps. Using findings to develop the newsletters, and prioritizing content that addressed informational needs around ABA services.</p>
+          <span class="artifact-tag">Newsletter &#183; Needs Assessment</span>
+        </div>
+      </div>
+      <div class="area-card">
+        <div class="area-number">II</div>
+        <div>
+          <div class="area-label">Area of Responsibility</div>
+          <h3>Implementation</h3>
+          <p>Executed and aided in development and distribution of the agency brochure into a health education resource material for clients, families, and referral partners.</p>
+          <span class="artifact-tag">Agency Brochure</span>
+        </div>
+      </div>
+      <div class="area-card">
+        <div class="area-number">III</div>
+        <div>
+          <div class="area-label">Area of Responsibility</div>
+          <h3>Advocacy</h3>
+          <p>Created advocacy focused media in newsletters, including a direct call-to-action encouraging caregiver participation in events and advancing public awareness of ABA therapy funding cuts in NYS</p>
+          <span class="artifact-tag">February Newsletter &#183; Call-to-Action</span>
+        </div>
+      </div>
+      <div class="area-card">
+        <div class="area-number">IV</div>
+        <div>
+          <div class="area-label">Area of Responsibility</div>
+          <h3>Communication</h3>
+          <p>Developed newsletter as a health communication artifact, to ensure clear and accessible language, with an emphasis on culturally appropriate framing, and using clear messaging that resonated with the audience.</p>
+          <span class="artifact-tag">Newsletter</span>
+        </div>
+      </div>
+      <div class="area-card">
+        <div class="area-number">V</div>
+        <div>
+          <div class="area-label">Area of Responsibility</div>
+          <h3>Leadership &amp; Management</h3>
+          <p>Managing the editorial and design process from concept to post, with collaboration of the clinic owner. Demonstrating organizational and program management skills.</p>
+          <span class="artifact-tag">ABA-Wins Flyer</span>
+        </div>
+      </div>
+      <div class="area-card">
+        <div class="area-number">+</div>
+        <div>
+          <div class="area-label"><br/></div>
+          <h3><br/></h3>
+          <p><br/></p>
+          <span class="artifact-tag"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section style="background:#f5f3ef;">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Section 06</div>
+      <h2>Performance Appraisal &amp; Reflections</h2>
+    </div>
+    <div class="reflection-layout">
+      <div class="reflection-block">
+        <h3>Personal Reflection</h3>
+        <p>This internship strengthened my understanding of how to apply public health in numerous places. When dealing with communities I learned it is important to be inclusive, transparent and informed about my population. I needed to learn to be concise and how to appropriately communicate to an audience. With careful time, diligence and patience I have learned valuable skills to apply to my professional development.</p>
+        <p style="margin-top:14px;">Developing educational materials required me to think about my skills and knowledge about what I learned and applying it to health literacy. I had to be culturally sensitive and informed, as well as ensure clear communication for my health communication posts. It has made me think in different ways that have altered how I view the realm of public health. I am leaving this experience with more confidence in my role as a soon to be future health education specialist and this internship has help solidified my understanding of public health.</p>
+      </div>
+      <div class="appraisal-block">
+        <h3>Performance Appraisal Summary</h3>
+        <p style="font-size:13px;margin-bottom:20px;">Assessment ratings&#160;</p>
+        <div class="rating-row">
+          <span class="rating-label">Health Communication</span>
+          <div class="rating-dots">
+            <div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot gold"></div>
+          </div>
+        </div>
+        <div class="rating-row">
+          <span class="rating-label">Needs Assessment</span>
+          <div class="rating-dots">
+            <div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div>
+          </div>
+        </div>
+        <div class="rating-row">
+          <span class="rating-label">Program Planning</span>
+          <div class="rating-dots">
+            <div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot"></div>
+          </div>
+        </div>
+        <div class="rating-row">
+          <span class="rating-label">Advocacy</span>
+          <div class="rating-dots">
+            <div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot gold"></div><div class="dot gold"></div>
+          </div>
+        </div>
+        <div class="rating-row">
+          <span class="rating-label">Professionalism</span>
+          <div class="rating-dots">
+            <div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot gold"></div>
+          </div>
+        </div>
+        <div class="rating-row">
+          <span class="rating-label">Independence</span>
+          <div class="rating-dots">
+            <div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div><div class="dot filled"></div>
+          </div>
+        </div>
+        <p style="font-size:11px;color:#aaa;margin-top:16px;"><br/></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="overlap-section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow"><br/></div>
+      <h2 style="color:white;">Where Public Health Meets ABA</h2>
+    </div>
+    <div class="venn-row">
+      <div class="venn-col">
+        <div class="venn-col-title"><br/></div>
+      </div>
+      <div class="venn-center">
+        <div class="venn-overlap-circle">
+          Evidence-Based Practice &#183; Family Empowerment &#183; Health Literacy &#183; Culturally Responsive Care
+        </div>
+      </div>
+      <div class="venn-col">
+        <div class="venn-col-title"><br/></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section>
+  <div class="container">
+    <div class="section-eyebrow">Get In Touch</div>
+    <h2>Connect With Bryan</h2>
+    <p>Open to professional opportunities, collaborative projects, and conversations about public health, ABA, and empowering neurodiverse communities.<br/><br/>Click below for more information.</p>
+    <div class="contact-links">
+      <a rel="noopener" href="mailto:your@email.com" class="contact-link">✉ bsolo2@brockport.edu</a>
+      <a rel="noopener" href="https://linkedin.com/in/yourprofile" class="contact-link" target="_blank">&lt;--</a>
+      <a rel="noopener" href="javascript://" class="contact-link">--&gt;</a>
+      <a rel="noopener" href="https://livingsoulaba.com/" class="contact-link" target="_blank">&#127760; Living Soul ABA</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>&#169; 2026 Bryan Solomon &#183; Public Health E-Portfolio &#183; Built for Living Soul of NY ABA Internship</span>
+</footer>
+
+
+<div>
+  <div class="edit-hint">Click any text to edit it</div>
+  ✏ Edit Mode
+  &#128190; Save Changes
+</div>
+
+
+
+
+<script type="module" src="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/mathjax.js"></script><script type="text/javascript">document.addEventListener('DOMContentLoaded', function() {
+					if (document.querySelector('math, .d2l-element, .d2l-cplus-layout') || /\$\$|\\\(|\\\[|\\begin{|\\ref{|\\eqref{/.test(document.body.innerHTML)) {
+						document.querySelectorAll('mspace[linebreak="newline"]').forEach(elm => {
+							elm.setAttribute('style', 'display: block; height: 0.5rem;');
+						});
+
+						document.querySelectorAll('math mmultiscripts > none').forEach(elm => {
+							const mrow = document.createElementNS('http://www.w3.org/1998/Math/MathML', 'mrow');
+							elm.replaceWith(mrow);
+						});
+
+						window.D2L.MathJax.loadMathJax({
+							outputScale: 1,
+							renderLatex: true,
+							enableMML3Support: false
+						});
+					}
+				});</script><script type="module" src="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/prism.js"></script><script type="text/javascript">document.addEventListener('DOMContentLoaded', function() {
+					document.querySelectorAll('.d2l-code').forEach(code => {
+						window.D2L.Prism.formatCodeElement(code, true);
+					});
+				});</script><script type="module" src="https://s.brightspace.com/lib/bsi/2026.4.226/unbundled/embeds.js"></script><script type="text/javascript">document.addEventListener('DOMContentLoaded', function() {
+					window.D2L.EmbedRenderer.renderEmbeds(document.body);
+				});</script></body></html>
